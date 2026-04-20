@@ -1,5 +1,4 @@
 ![banner](https://github.com/Piyumi-Jayathilake/Piyumi-Jayathilake/blob/main/Blue%20Modern%20Software%20Engineer%20LinkedIn%20Banner.png?raw=true)
-# Piyumi Jayathilake
 
 <h1 align="center">Hi 👋, I'm Piyumi Jayathilake</h1>
 <h3 align="center">Software Engineering Intern | IT Undergraduate at University of Moratuwa</h3>
